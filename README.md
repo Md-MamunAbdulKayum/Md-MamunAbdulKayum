@@ -2,8 +2,6 @@
   <img src="./mamun-kayum-github-banner.jpg" alt="Mamun Kayum. Enterprise software developer. Open source. Ottawa." width="100%">
 </p>
 
-<h3 align="center">Md Mamun Abdul Kayum</h3>
-
 <p align="center">
   Cloud-Native Microservices | Cybersecurity | Full-stack development · Ottawa, Canada<br>
   I take features from design to take-off.
