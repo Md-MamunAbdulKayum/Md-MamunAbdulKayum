@@ -23,7 +23,7 @@
   <a href="https://notearena.com/wp-content/plugins/mamun-portfolio/assets/MamunKayum_Resume.pdf">Resume</a>
 </p>
 
-Security products by day. Apps and websites the rest of the time. I like owning the whole path: the API, the screen someone actually taps, the cluster it runs on, and the night it needs a human.
+Security products by day. Apps and websites in my spare time. I like owning the whole path: the API, the screen someone actually taps, the cluster it runs on, and the night it needs a human.
 
 Most of that work is Java, Go, and Python on Kubernetes and OpenShift, with React or Android on the front. Hardening, geo-resilient failover, pipelines, and the graphs that tell you the truth are part of the same feature. I review carefully, mentor when it helps, and use AI without skipping the tests.
 
