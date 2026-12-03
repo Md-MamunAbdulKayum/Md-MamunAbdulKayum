@@ -23,31 +23,19 @@
   <a href="https://notearena.com/wp-content/plugins/mamun-portfolio/assets/MamunKayum_Resume.pdf">Resume</a>
 </p>
 
-I build security products that telecom operators run in production, and I write apps and websites because I like making things. At Nokia I own the path from spike to support: design, code, test, package, deploy, and operate.
+I build security and cloud software that runs in production, and I write apps and websites because I like making things. I take a feature from the first sketch through testing, release, and support.
 
-| At Nokia | Beyond the day job |
-| --- | --- |
-| **1,100+** commits on NEDR and NES | **7+** years in tech |
-| **260+** Jira tickets | **6** apps on Google Play |
-| **20+** releases shipped | **3.99 / 4** CGPA, Dean's Honours |
+**7+** years in tech · **6** apps on Google Play · **3.99 / 4** CGPA, Dean's Honours
 
 ### What I work on
 
-**Security.** [NetGuard NEDR](https://notearena.com/mamun/#mk-experience), a cloud-native XDR product, and NetGuard NES, which inspects customer network traffic. Both are used by telecom operators.
+**Security.** Cloud-native security software used by telecom operators.
 
-**Cloud.** Kubernetes, OpenShift, Helm, Ansible, and the Jenkins pipelines that turn a build into a release.
+**Cloud.** Kubernetes, OpenShift, Helm, Ansible, and the pipelines that turn a build into a release.
 
 **Apps and the web.** Six Android apps as [Kothok Soft](https://play.google.com/store/apps/developer?id=Kothok+Soft), the [NoteArena](https://notearena.com/) learning site, and [PlayPavilion](https://playpavilion.com/).
 
-### Nokia, in short
-
-Software Development Engineer since January 2021. I joined as a co-op and was promoted the same year. Code in 14+ consecutive NEDR releases (R23 through R26.11) and in NES 21.5 through 22.10.
-
-- Shipped the NEDR notification system in Java and Spring Boot (email and syslog), with shorter JWT lifetimes, session revocation, and signing-key rotation.
-- Designed geo-resilient failover: a custom GSLB on PowerDNS plus a Java consensus module for cross-site switchover.
-- Built the Ansible bare-metal installer, Go webhook and syslog services for cluster security, and Fluent Bit plus SNMP integrations for Kubernetes and OpenShift.
-
-### Also along the way
+### Along the way
 
 | When | What |
 | --- | --- |
@@ -64,4 +52,4 @@ Java, Go, Python, Spring Boot, Kafka, Kubernetes, OpenShift, Helm, Ansible, Dock
 
 I care about ownership, calm debugging, careful reviews, mentoring, and using AI as part of the work.
 
-The full story, including how I think about building software and a few chapters from 2014 to now, is on my [portfolio](https://notearena.com/mamun/). The best way to reach me is [LinkedIn](https://www.linkedin.com/in/mamun-kayum-9b7111b2/).
+The longer story is on my [portfolio](https://notearena.com/mamun/). The best way to reach me is [LinkedIn](https://www.linkedin.com/in/mamun-kayum-9b7111b2/).
