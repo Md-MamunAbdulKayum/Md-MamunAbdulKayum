@@ -31,23 +31,39 @@ Backend & Microservices Development · Event-Driven Architecture & REST APIs · 
 
 ### What I work on
 
-**Security.** Cloud-native security software used by telecom operators.
+**Security.** Cloud-native security software used by telecom operators, including authentication, transport security, and access control.
 
-**Cloud.** Kubernetes, OpenShift, Helm, Ansible, and the pipelines that turn a build into a release.
+**Backend.** Microservices and event-driven systems in Java, Spring Boot, Go, and Python, with REST APIs and message-driven workflows.
 
-**Apps and the web.** Android apps as [Kothok Soft](https://play.google.com/store/apps/developer?id=Kothok+Soft), the [NoteArena](https://notearena.com/) learning site, and [PlayPavilion](https://playpavilion.com/).
+**Cloud.** Kubernetes and OpenShift, Helm and Kustomize, Ansible for bare metal, and container images built for release.
 
-### Along the way
+**Delivery.** Jenkins pipelines, infrastructure as code, and test-driven development from design through production.
 
-| When | What |
-| --- | --- |
-| 2018 – present | Android apps, published as Kothok Soft |
-| May – Nov 2019 | Volunteer software developer, Adjutans Technologies |
-| 2017 – 2018 | Software Engineer, BJIT Group, on Java and Java EE work for Valmet |
+**Reliability.** High availability, geo-resilient failover, and on-call support when a production system needs it.
+
+**Observability.** Metrics, alerts, dashboards, and log forwarding so operators can see what a system is doing.
+
+**Apps and the web.** Android and Flutter apps as [Kothok Soft](https://play.google.com/store/apps/developer?id=Kothok+Soft), plus [NoteArena](https://notearena.com/) and [PlayPavilion](https://playpavilion.com/).
 
 ### Toolbox
 
-Java, Go, Python, Spring Boot, Kafka, Kubernetes, OpenShift, Helm, Ansible, Docker, Prometheus, Grafana, Jenkins.
+**Languages.** Java, Go, Python, Groovy, JavaScript, Bash, C, C++, PHP
+
+**Backend.** Spring Boot, Spring WebFlux, Spring Security, Kafka, OpenAPI, JPA, Hibernate, Node.js, Express
+
+**Data.** OpenSearch, Elasticsearch, MariaDB, PostgreSQL, MySQL, Valkey, MongoDB, SQLite
+
+**Platforms.** Kubernetes, OpenShift, Helm, Kustomize, Docker, Buildah, Podman, Ansible, Jenkins, GitLab CI, Nginx
+
+**Observability.** Prometheus, Alertmanager, Grafana, OpenTelemetry, Fluent Bit, Filebeat, ELK
+
+**Security.** Keycloak, JWT, mTLS, Wazuh, Suricata, Trivy, ModSecurity
+
+**Testing.** JUnit, Mockito, JaCoCo, pytest, Testify, Robot Framework
+
+**Apps.** Flutter, Android, React, Room
+
+**Daily tools.** IntelliJ IDEA, VS Code, Cursor, Windsurf, Android Studio, Git, Jira
 
 I care about ownership, calm debugging, careful reviews, mentoring, and using AI as part of the work.
 
