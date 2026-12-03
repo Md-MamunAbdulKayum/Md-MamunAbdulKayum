@@ -25,7 +25,9 @@
 
 I build security and cloud software that runs in production, and I write apps and websites because I like making things. I take a feature from the first sketch through testing, release, and support.
 
-**7+** years in tech · **6** apps on Google Play · **3.99 / 4** CGPA, Dean's Honours
+### Areas of expertise
+
+Backend & Microservices Development · Event-Driven Architecture & REST APIs · Cloud-Native Platforms (Kubernetes, OpenShift) · Application Security & Hardening · CI/CD & Infrastructure as Code · Observability & Production Support · High Availability & Geo-Resilience · Test-Driven Development · Technical Leadership & Mentoring · Cross-Functional Collaboration · Agile SDLC · AI-Assisted Development
 
 ### What I work on
 
@@ -33,7 +35,7 @@ I build security and cloud software that runs in production, and I write apps an
 
 **Cloud.** Kubernetes, OpenShift, Helm, Ansible, and the pipelines that turn a build into a release.
 
-**Apps and the web.** Six Android apps as [Kothok Soft](https://play.google.com/store/apps/developer?id=Kothok+Soft), the [NoteArena](https://notearena.com/) learning site, and [PlayPavilion](https://playpavilion.com/).
+**Apps and the web.** Android apps as [Kothok Soft](https://play.google.com/store/apps/developer?id=Kothok+Soft), the [NoteArena](https://notearena.com/) learning site, and [PlayPavilion](https://playpavilion.com/).
 
 ### Along the way
 
@@ -42,9 +44,6 @@ I build security and cloud software that runs in production, and I write apps an
 | 2018 – present | Android apps, published as Kothok Soft |
 | May – Nov 2019 | Volunteer software developer, Adjutans Technologies |
 | 2017 – 2018 | Software Engineer, BJIT Group, on Java and Java EE work for Valmet |
-| 2020 – 2021 | Diploma in Computer Programming, Algonquin College. Dean's Honours List |
-| 2011 – 2015 | B.Sc. in Computer Science and Engineering, CUET |
-| 2014 | 2nd runner-up, ICPSD system development |
 
 ### Toolbox
 
