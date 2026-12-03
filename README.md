@@ -5,7 +5,7 @@
 <h3 align="center">Md Mamun Abdul Kayum</h3>
 
 <p align="center">
-  Software Development Engineer at Nokia · Ottawa, Canada<br>
+  Cloud-Native Microservices | Cybersecurity | Full-stack development · Ottawa, Canada<br>
   I take features from design to take-off.
 </p>
 
