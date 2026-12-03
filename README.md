@@ -27,6 +27,4 @@ Security products by day. Apps and websites the rest of the time. I like owning 
 
 Most of that work is Java, Go, and Python on Kubernetes and OpenShift, with React or Android on the front. Hardening, geo-resilient failover, pipelines, and the graphs that tell you the truth are part of the same feature. I review carefully, mentor when it helps, and use AI without skipping the tests.
 
-[Kothok Soft](https://play.google.com/store/apps/developer?id=Kothok+Soft) · [NoteArena](https://notearena.com/) · [PlayPavilion](https://playpavilion.com/)
-
 The longer story is on my [portfolio](https://notearena.com/mamun/). The best way to reach me is [LinkedIn](https://www.linkedin.com/in/mamun-kayum-9b7111b2/).
